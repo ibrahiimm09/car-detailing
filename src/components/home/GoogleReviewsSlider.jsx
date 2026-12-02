@@ -192,7 +192,7 @@ const reviews = [
   },
   {
     id: 19,
-    name: "Rene'",
+    name: "Rene",
     timeAgo: "a month ago",
     rating: 5,
     initials: "R",
